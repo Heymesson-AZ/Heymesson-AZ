@@ -155,7 +155,7 @@ Utilização do ecossistema Expo.
 
 <img src="https://img.shields.io/badge/VER_REPOSITÓRIO-0D1117?style=for-the-badge&logo=github&logoColor=white"/>
 
-🏢 03. SG3S — Sistema de Gerenciamento
+🏢 03. SGHA — Sistema de Gerenciamento
 
 <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white"/>
 <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
