@@ -37,7 +37,7 @@
         tecnologias: [
             "PHP", "Laravel", "JavaScript",
             "React", "React Native", "Python",
-            "Node.js", "MySQL"
+            "MySQL"
         ],
     
         infraestrutura: "Oracle Cloud Infrastructure",
@@ -72,7 +72,7 @@ Gosto de aprender novas tecnologias, desenvolver projetos práticos e aplicar me
 
 ⚙️ Frameworks e Bibliotecas
 
-<img src="https://skillicons.dev/icons?i=laravel,react,nodejs,bootstrap&theme=dark" alt="Frameworks"/>
+<img src="https://skillicons.dev/icons?i=laravel,react,bootstrap&theme=dark" alt="Frameworks"/>
 
 <br/><br/>
 
@@ -240,6 +240,7 @@ Interface estilizada com Bootstrap.
 ☁️ Explorando infraestrutura em nuvem e hospedagem de aplicações.
 
 🚀 Desenvolvendo projetos práticos e aprimorando minhas habilidades.
+🌱 Aprendendo Node.js e desenvolvimento backend com JavaScript.
 
 <!-- ================================================== -->
 
